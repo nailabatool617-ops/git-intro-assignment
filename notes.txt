@@ -1,1 +1,4 @@
 I learn push and pull commands, Fork and clone the project.
+Git add stages changes so Git knows what to include in the next snapshot. 
+Git commit saves those staged changes as a permanent checkpoint in the local repository with a descriptive message. 
+Git push uploads the committed changes from the local repository to the remote repository, making them available to others.
